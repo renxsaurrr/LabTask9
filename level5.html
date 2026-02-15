@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 5: Counter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class = "container">
+        <div class = "row justify-content-center align-items-center vh-100" >
+            <div class = "col-12 col-md-8 col-lg-6" >
+                <div class = "card shadow" >
+                    <div class = "card-body" >
+                        <span class = "badge bg-primary" > Level 5 </span>
+                        <h2 class="h4 fw-bold mt-2">Counter: Coins</h2>
+                        <p class="text-muted">
+                         Use + and - buttons. Coins cannot go below 0.
+                        </p>
+
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <button id="minusBtn" class="btn btn-outline-secondary">
+                                            -1
+                            </button>
+                        <div class="fw-bold fs-5">Coins: <span id="coins">0</span></div>
+                        <button id="plusBtn" class="btn btn-outline-secondary">
+                        +1
+                        </button>
+                        </div>
+                        <div class = "d-flex gap-2 mt-3" >
+                            <a href = "level4.html" class = "btn btn-secondary w-50" > Back </a>
+                            <a href = "level6.html" class = "btn btn-primary w-50" > Next </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+      let coins = 0;
+
+      const coinsSpan = document.getElementById("coins");
+      const plusBtn = document.getElementById("plusBtn");
+      const minusBtn = document.getElementById("minusBtn");
+
+      plusBtn.addEventListener("click", function () {
+        coins++;
+        coinsSpan.textContent = coins;
+      });
+
+      minusBtn.addEventListener("click", function () {
+        if (coins > 0) coins--;
+        coinsSpan.textContent = coins;
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
